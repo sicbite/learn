@@ -1,0 +1,11 @@
+https://linuxcommand.org/lc3_writing_shell_scripts.php
+https://wiki.archlinux.org/title/General_recommendations
+https://tldp.org/LDP/Bash-Beginners-Guide/html/
+https://doc.rust-lang.org/book/
+https://doc.rust-lang.org/rust-by-example/
+https://www.w3schools.com/git/default.asp
+https://www.w3schools.com/bash/index.php
+https://medium.com/@nitish-ku/step-by-step-guide-to-set-up-ssh-for-github-on-your-machine-2d86ee3c282d
+https://www.markdownguide.org/basic-syntax/
+https://neovim.io/doc/user/usr_01.html#tutor
+https://modelslab.com/?audience_segment=&click_id=Cj0KCQiAubrJBhCbARIsAHIdxD_U784g-AOZm4E-AZE9NodyJcxUaYNaaOBfdobXThLlMF4J8_3nQ7gaAsPFEALw_wcB&creative_id=&creative_type=&device=c&gad_campaignid=22951653724&gad_source=2&gclid=Cj0KCQiAubrJBhCbARIsAHIdxD_U784g-AOZm4E-AZE9NodyJcxUaYNaaOBfdobXThLlMF4J8_3nQ7gaAsPFEALw_wcB&geo=9061357&keyword=&matchtype=&searchterm=%7Bquerystring%7D&utm_campaign=22951421260&utm_content=&utm_medium=x&utm_placement=&utm_source=google&utm_term=
